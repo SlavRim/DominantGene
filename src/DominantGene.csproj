@@ -1,0 +1,16 @@
+﻿<Project Sdk="SlavRim.ModSdk">
+	
+	<PropertyGroup>
+		<ModName>DominantGene</ModName>
+        <RootNamespace>DominantGene</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Lib.Harmony" Version="2.2.2" ExcludeAssets="runtime" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Using Include="HarmonyLib" />
+	</ItemGroup>
+	
+</Project>

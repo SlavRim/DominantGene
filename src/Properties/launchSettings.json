@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "RimWorld 1.7": {
+      "commandName": "Executable",
+      "executablePath": "dotnet",
+      "commandLineArgs": "tool run rim-mod-tool -- dev --version 1.7"
+    }
+  }
+}
