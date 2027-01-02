@@ -4,6 +4,7 @@
 	<description>The germline genes of the person carrying this gene are particularly assertive in expression, and will enforce the xenotype onto the child.</description>
 	<author>Sl4vP0weR</author>
 	<packageId>Sl4vP0weR.DominantGene</packageId>
+	<url>https://github.com/SlavRim/DominantGene</url>
 	<supportedVersions>
 		<li>1.4</li>
 		<li>1.5</li>
